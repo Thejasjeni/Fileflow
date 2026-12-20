@@ -34,7 +34,8 @@ FileFlow is a clean, open-source file conversion app. The current version suppor
 ## Run locally
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fileflow.git
+git clone https://github.com/Thejasjeni
+/fileflow.git
 cd fileflow
 npm install
 npm run dev
